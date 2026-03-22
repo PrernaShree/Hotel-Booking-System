@@ -1,0 +1,194 @@
+/* styles.css */
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body Styling with Full-screen Background */
+  body {
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+  }
+  
+  /* Home Page Background */
+  .home-page {
+    background-image: url('assets/Hotel.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+  }
+  
+  /* Home Header Styling */
+  .home-header {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    color: #47cdde;
+  }
+  
+  .home-header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+  }
+  
+  .home-header p {
+    font-size: 1.5rem;
+  }
+  
+  /* Room Details Page Background */
+  .room-details-page {
+    background-image: url('assets/Hotelrrom.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+  }
+  
+  /* Room Details Header */
+  .room-details-header {
+    background-color: rgba(181, 130, 130, 0.6);
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .room-details-header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+  }
+  
+  /* Confirmation Page Background */
+  .confirmation-page {
+    background-image: url('assets/Reception.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    color: #511414;
+  }
+  
+  /* Confirmation Header */
+  .confirmation-header {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .confirmation-header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+  }
+  
+  /* Booking Options */
+  .booking-options {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    color: rgb(61, 25, 25);
+  }
+  
+  .room-list {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .room-item {
+    background: #cce1e158;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .room-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  .room-item h3 {
+    color: #040813;
+  }
+  
+  .room-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Room Details */
+  .room-details {
+    padding: 30px;
+    background-color: rgba(193, 113, 116, 0.329);
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+    margin: 40px auto;
+  }
+  
+  .form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  input {
+    padding: 15px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+  }
+  
+  button {
+    padding: 15px;
+    font-size: 1.2rem;
+    background-color: #48c6ef;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #1a9bb5;
+  }
+  
+  /* Confirmation */
+  .confirmation {
+    padding: 20px;
+    background-color: #d4edda;
+    border-radius: 10px;
+    color: #155724;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  

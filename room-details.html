@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Details - Hotel Booking System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="room-details-page">
+
+  <header class="room-details-header">
+    <div class="hero-content">
+      <h1>Room Details</h1>
+      <p>Learn more about your selected room.</p>
+    </div>
+  </header>
+
+  <div class="room-details">
+    <div id="room-info">
+      <!-- Room info will be dynamically injected here via JavaScript -->
+    </div>
+
+    <div class="form-fields">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="text" id="name" placeholder="Email">
+      <input type="text" id="name" placeholder="Contact Number">
+      <input type="text" id="name" placeholder="Identification (Aadhaar/PAN)">
+      <input type="number" id="numNights" value="1" min="1" placeholder="Number of Nights">
+      <button onclick="bookRoom()">Book Room</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

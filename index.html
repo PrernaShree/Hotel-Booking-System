@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+
+  <header class="home-header">
+    <div class="hero-content">
+      <h1>HOTEL SUNRISE INTERNATIONAL</h1>
+      
+      <p>Book your dream stay today with just a few clicks</p>
+    </div>
+  </header>
+
+  <div class="booking-options">
+    <h2>Our Rooms</h2>
+    <div class="room-list">
+      <div class="room-item" onclick="window.location.href='room-details.html?room=1'">
+        <h3>Single Room</h3>
+        <img src="assets/d1.jpeg" sizes="5" alt="Single Room">
+        <p>Price: $100 / night</p>
+        <p>Available: 5</p>
+      </div>
+
+      <div class="room-item" onclick="window.location.href='room-details.html?room=2'">
+        <h3>Double Room</h3>
+        <img src="assets/D2.jpeg" alt="Double Room">
+        <p>Price: $150 / night</p>
+        <p>Available: 3</p>
+      </div>
+
+      <div class="room-item" onclick="window.location.href='room-details.html?room=3'">
+        <h3>Suite</h3>
+        <img src="assets/suite.jpg" alt="Suite">
+        <p>Price: $250 / night</p>
+        <p>Available: 2</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
